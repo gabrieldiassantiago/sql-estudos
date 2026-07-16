@@ -1,16 +1,16 @@
 # Estudos de SQL
 
-Documentação organizada para estudar fundamentos de banco de dados relacional, modelagem e comandos SQL.
+Documentação organizada para estudar teoria de banco de dados relacional, modelagem e comandos SQL.
 
 ## Conteúdos
 
-### Fundamentos
+### teoria
 
-- [O que é banco de dados](./01-fundamentos/01-o-que-e-banco-de-dados.md)
-- [SGBD e SQL](./01-fundamentos/02-sgbd-e-sql.md)
-- [Tabelas, linhas e colunas](./01-fundamentos/03-tabelas-linhas-e-colunas.md)
-- [Tipos de dados](./01-fundamentos/04-tipos-de-dados.md)
-- [NULL e constraints](./01-fundamentos/05-null-e-constraints.md)
+- [O que é banco de dados](./01-teoria/01-o-que-e-banco-de-dados.md)
+- [SGBD e SQL](./01-teoria/02-sgbd-e-sql.md)
+- [Tabelas, linhas e colunas](./01-teoria/03-tabelas-linhas-e-colunas.md)
+- [Tipos de dados](./01-teoria/04-tipos-de-dados.md)
+- [NULL e constraints](./01-teoria/05-null-e-constraints.md)
 
 ### Modelagem de dados
 
