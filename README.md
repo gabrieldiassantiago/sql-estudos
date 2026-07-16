@@ -6,11 +6,11 @@ Documentação organizada para estudar teoria de banco de dados relacional, mode
 
 ### teoria
 
-- [O que é banco de dados](./01-teoria/01-o-que-e-banco-de-dados.md)
-- [SGBD e SQL](./01-teoria/02-sgbd-e-sql.md)
-- [Tabelas, linhas e colunas](./01-teoria/03-tabelas-linhas-e-colunas.md)
-- [Tipos de dados](./01-teoria/04-tipos-de-dados.md)
-- [NULL e constraints](./01-teoria/05-null-e-constraints.md)
+- [O que é banco de dados](./teoria/01-o-que-e-banco-de-dados.md)
+- [SGBD e SQL](./teoria/02-sgbd-e-sql.md)
+- [Tabelas, linhas e colunas](./teoria/03-tabelas-linhas-e-colunas.md)
+- [Tipos de dados](./teoria/04-tipos-de-dados.md)
+- [NULL e constraints](./teoria/05-null-e-constraints.md)
 
 ### Modelagem de dados
 
